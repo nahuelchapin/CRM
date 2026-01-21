@@ -1,0 +1,6 @@
+venv/
+_pycache_/
+*.pyc
+crm.db
+.env
+leads_crm.xlsx
